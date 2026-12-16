@@ -1,1 +1,1 @@
-# ACT5_ANIMALITOS
+# Atlas Animal - Design System
