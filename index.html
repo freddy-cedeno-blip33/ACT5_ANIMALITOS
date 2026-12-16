@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas Animal | Biblioteca de interfaz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="masthead">
+        <div class="brand"><span class="mark" aria-hidden="true">+</span> ATLAS <small>ANIMAL</small></div>
+        <span class="edition">Manual de atención · UI / 05</span>
+    </header>
+    <main class="workspace">
+        <section class="intro" aria-labelledby="title">
+            <p class="eyebrow">01 / Expediente de rescate</p>
+            <h1 id="title">De la calle<br>al cuidado.</h1>
+            <p>Componentes de interfaz para clasificar, registrar y acompañar casos de rescate animal.</p>
+            <a class="btn btn-primary" href="#registro">Abrir ficha de ingreso</a>
+        </section>
+        <section class="card dossier" aria-labelledby="case-title">
+            <div class="case-heading"><span class="eyebrow">CASO DE EJEMPLO · AA-024</span><span class="badge badge-high">Alta</span></div>
+            <div class="animal-symbol" aria-hidden="true"><svg viewBox="0 0 240 130" width="240" height="130"><path d="M62 100 Q50 59 83 43 L75 13 L108 35 Q130 28 151 38 L174 15 L168 53 Q192 80 171 105 Q122 127 62 100Z" fill="#d8e5ed" stroke="#123b55" stroke-width="3"/><circle cx="101" cy="69" r="5" fill="#123b55"/><circle cx="144" cy="69" r="5" fill="#123b55"/><path d="M115 82 L130 82 L123 90 Z M123 90 Q112 103 105 93 M123 90 Q134 103 141 93" fill="none" stroke="#123b55" stroke-width="3" stroke-linecap="round"/><path d="M25 65 H45 M195 65 H215 M35 55 V75 M205 55 V75" stroke="#c66a3b" stroke-width="2"/></svg></div>
+            <h2 id="case-title">Tinta</h2>
+            <p>Felina adulta · evaluación inicial</p>
+            <dl class="facts"><div><dt>Ingreso</dt><dd>Reporte ciudadano</dd></div><div><dt>Atención</dt><dd>Evaluación veterinaria</dd></div></dl>
+        </section>
+        <section class="card registry" id="registro" aria-labelledby="form-title">
+            <p class="eyebrow">02 / Controles de entrada</p>
+            <h2 id="form-title">Ficha de ingreso</h2>
+            <p class="muted">Demostración local; no almacena expedientes.</p>
+            <form action="#registro" method="get">
+                <div class="field"><label for="animal">Nombre del animal</label><input id="animal" name="animal" placeholder="Ej. Tinta" required></div>
+                <div class="field"><label for="species">Especie</label><select id="species" name="species" required><option value="">Seleccionar</option><option>Canina</option><option>Felina</option><option>Otra</option></select></div>
+                <div class="field"><label for="sector">Sector del rescate</label><input id="sector" name="sector" placeholder="Barrio o comunidad" required></div>
+                <div class="field"><label for="priority">Urgencia</label><select id="priority" name="priority" required><option value="">Seleccionar</option><option>Alta</option><option>Media</option><option>Baja</option></select></div>
+                <div class="actions"><button class="btn btn-primary" type="submit">Validar ficha</button><a class="btn btn-secondary" href="#prioridades">Ver prioridades</a><button class="btn btn-danger" type="reset">Borrar datos</button></div>
+            </form>
+        </section>
+        <section class="card priorities" id="prioridades" aria-labelledby="priority-title">
+            <p class="eyebrow">03 / Semáforo de casos</p><h2 id="priority-title">Prioridades</h2>
+            <article class="case-line"><span class="badge badge-high">Alta</span><div><h3>Tinta</h3><p>Evaluación inicial</p></div></article>
+            <article class="case-line"><span class="badge badge-medium">Media</span><div><h3>Rulo</h3><p>Seguimiento clínico</p></div></article>
+            <article class="case-line"><span class="badge badge-low">Baja</span><div><h3>Brisa</h3><p>En proceso de adopción</p></div></article>
+            <p class="muted">Ejemplos visuales de clasificación.</p>
+        </section>
+        <section class="palette" aria-labelledby="palette-title"><p class="eyebrow">04 / Identidad visual</p><h2 id="palette-title">Código cromático</h2><div class="swatches"><div><i class="swatch primary"></i>Primario</div><div><i class="swatch secondary"></i>Secundario</div><div><i class="swatch success"></i>Éxito</div><div><i class="swatch error"></i>Error</div><div><i class="swatch warning"></i>Advertencia</div></div></section>
+    </main>
+    <footer>ATLAS ANIMAL · Biblioteca de componentes HTML5 / CSS3 · Actividad 5</footer>
+</body>
+</html>
